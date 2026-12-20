@@ -1,0 +1,56 @@
+/* Full-width readable tables for beliweb-work Obsidian vault */
+.markdown-rendered .table-wrapper,
+.markdown-source-view.mod-cm6 .cm-table-widget {
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.markdown-rendered table,
+.markdown-source-view.mod-cm6 .cm-table-widget table {
+  width: max-content;
+  min-width: 100%;
+  font-size: 0.88em;
+  border-collapse: collapse;
+}
+
+.markdown-rendered th,
+.markdown-source-view.mod-cm6 .cm-table-widget th {
+  white-space: nowrap;
+  word-break: normal;
+}
+
+.markdown-rendered td,
+.markdown-source-view.mod-cm6 .cm-table-widget td {
+  word-break: normal;
+  overflow-wrap: break-word;
+  vertical-align: top;
+}
+
+/* Keep numeric/phone/status columns compact on one line */
+.markdown-rendered td:nth-child(1),
+.markdown-rendered td:nth-child(5),
+.markdown-rendered td:nth-child(8),
+.markdown-rendered td:nth-child(9),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(1),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(5),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(8),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(9) {
+  white-space: nowrap;
+}
+
+/* Prevent narrow squeeze on Nama, Website, and Alasan Skor */
+.markdown-rendered td:nth-child(2),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(2) {
+  min-width: 180px;
+}
+
+.markdown-rendered td:nth-child(7),
+.markdown-source-view.mod-cm6 .cm-table-widget td:nth-child(7) {
+  min-width: 180px;
+}
+
+.markdown-rendered td:last-child,
+.markdown-source-view.mod-cm6 .cm-table-widget td:last-child {
+  min-width: 280px;
+  max-width: 460px;
+}
