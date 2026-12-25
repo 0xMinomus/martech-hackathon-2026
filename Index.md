@@ -48,6 +48,11 @@ status: Phase 1 - Penyusunan Proposal
 8. [[08-Dokumentasi-Resmi-Meta-Business-Agent]] — Ekstrak teknis lengkap dari link resmi Guidebook & Meta for Developers (`agent_eligibility`, API `connectors`/`connector-tools`/`agent_event`/`thread_control`, batasan multimodal & WhatsApp Flows, serta pricing H2 2026 `$2/1M tokens`).
 9. [[09-Riset-Mendalam-XLSMART-dan-ESTABIZ]] — Riset mendalam korporasi **PT XLSMART Telecom Sejahtera Tbk** (merger XL Axiata × Smartfren, **ESTA Ecosystem**), katalog & harga aktual live `estabiz.xlsmart.co.id`, audit friksi situs *soft launch*, dan data pasar UMKM Indonesia.
 
+### D. Progress Tim (`progress-tim/`)
+- [[progress-tim/01-Ide-Utama-dan-Problem-Statement|01 — Ide Utama & Problem Statement (`0xAlpha`)]] — Pengunci *core framing*, 3 akar masalah, dan 5 pilar solusi **ESTABIZ BizPilot**.
+- [[progress-tim/02-Progress-Tim|02 — Progress Tracker Tim]] — Checklist pembagian tugas 5 role, milestone H-6 menuju 31 Des 2026, dan log harian.
+- [[progress-tim/03-Panduan-dan-Log-Wawancara|03 — Panduan & Log Wawancara UMKM]] — 7 pertanyaan wawancara terikat ke problem statement + tabel rekap bukti lapangan.
+
 ---
 
 ## Sumber Primer (`sources/`)
