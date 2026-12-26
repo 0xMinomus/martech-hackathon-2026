@@ -19,6 +19,8 @@ tags:
 | **Team Code** | `SMH26-QLU3WG` |
 | **University** | `Universitas Udayana` |
 | **Use Case Assignment** | `XLSMART` ([[04-Use-Case-XLSMART-ESTABIZ\|ESTABIZ by XLSMART]]) |
+| **Solution Name** | `BizGuide by ESTABIZ` |
+| **Proposal Title** | `BizGuide by ESTABIZ: Konsultasi, Transaksi, dan Retensi B2B Terpadu di WhatsApp untuk UMKM Indonesia` |
 
 ---
 

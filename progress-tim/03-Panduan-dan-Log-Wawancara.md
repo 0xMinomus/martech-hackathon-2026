@@ -4,7 +4,7 @@ tags:
   - 0xAlpha
   - interview
   - validation
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 03 — Panduan & Log Wawancara UMKM (7 Pertanyaan)
@@ -36,7 +36,7 @@ updated: 2026-12-25
    > *"Setelah beli paket internet atau langganan aplikasi, pernah tidak lupa memperpanjang sampai operasional terganggu, atau bingung cek status pengiriman SIM fisik dan cara aktivasinya?"*
    - *Yang dicari:* Bukti hilangnya *repeat purchase* dan perlunya pelacakan + pengingat perpanjangan di 1 thread WA.
 
-6. **Uji Konsep Solusi *BizPilot* (3-Pertanyaan + Hybrid Checkout di WA) *(Validasi Bab 3)***
+6. **Uji Konsep Solusi *BizGuide* (3-Pertanyaan + Hybrid Checkout di WA) *(Validasi Bab 3)***
    > *"Seandainya ada akun WhatsApp resmi centang biru dari XLSMART yang cukup tanya 3 hal singkat soal usaha Bapak/Ibu lalu langsung rekomendasikan paket yang pas, bisa isi data & bayar QRIS di chat, serta kirim info resi atau aktivasi di tempat yang sama — mau pakai atau masih ada kendala/keraguan?"*
    - *Yang dicari:* Minat adopsi nyata + alasan keraguan (trust, keamanan pembayaran, harga) untuk mitigasi di Bab 6.
 
@@ -48,9 +48,12 @@ updated: 2026-12-25
 
 ## 2. Format Rekap Hasil Wawancara (Untuk Bab 2, Bab 4 & Appendix)
 
+> **Google Sheets (Live Tim):** [Rekap-Wawancara-UMKM-0xAlpha](https://docs.google.com/spreadsheets/d/1NHK_X0qIiRwclx1TXsUKeXLoMS2SMnWxdhXVzfpMens/edit)
+> **Backup Excel Lokal:** [[Rekap-Wawancara-UMKM-0xAlpha.xlsx]] (3 tab: *Ringkasan & Statistik*, *Rekap 7 Pertanyaan*, dan *Panduan 7 Pertanyaan*).
+
 | No | Nama Usaha / Bidang | Jumlah Staf | Kanal Utama Beli Paket/Tools | Poin Masalah Utama (Q2–Q5) | Respons Solusi WA AI & Titik Handoff (Q6–Q7) | Kutipan Kunci (*Verbatim*) |
 | :---: | :--- | :---: | :--- | :--- | :--- | :--- |
-| 1 | *(Contoh: Kopi X / F&B)* | *12* | *WA / Konter* | *Bingung pilih paket, lupa perpanjang* | *Mau pakai; minta human jika komplain* | *"..."* |
+| 1 | **Usaha F&B Candikuning** *(Rishil Bali)* / F&B | Tidak disebut angka pasti *(tim server, bar & kitchen)* | Riset Google/Gemini/YouTube; order lewat web lalu telemarketing WA; bangun QR order ke WA | Sulit pilih sistem (coba free trial 30 hari berulang); pernah salah beli aplikasi pengeluaran harian hingga tak terpakai; alur web→WA terpecah; katalog WA Bisnis masih kurang fleksibel | Mau pakai jika sesuai kebutuhan setelah dipelajari; wajib ke CS manusia jika AI terasa template, tidak akurat/salah hitung, atau kasus kompleks | *"Sudah nyoba beli pencatatan pengeluaran harian... nggak sesuai keperluan, nggak kepakai."* \| *"Pelajari dulu, benar nggak apa yang dia rekomendasikan itu sesuai sama keperluan kita."* |
 | 2 | | | | | | |
 | 3 | | | | | | |
 | 4 | | | | | | |
@@ -60,8 +63,8 @@ updated: 2026-12-25
 
 ## 3. Ringkasan Angka Siap Masuk Proposal (Isi Setelah 5+ Wawancara)
 
-- **% Responden mengalami *decision fatigue* / bingung pilih paket (Q2–Q3):** `.../5 (...%)`
-- **% Responden memilih WhatsApp dibanding Web B2B (Q4):** `.../5 (...%)`
-- **% Responden pernah lupa perpanjang / kendala pascabeli (Q5):** `.../5 (...%)`
-- **% Responden bersedia mencoba WhatsApp AI BizPilot (Q6):** `.../5 (...%)`
-- **Temuan Masalah Baru (jika muncul di ≥2 usaha):** *(Catat di sini untuk disaring memakai aturan di `01-Ide-Utama-dan-Problem-Statement.md`)*
+- **% Responden mengalami *decision fatigue* / bingung pilih paket (Q2–Q3):** `1/1 (100%)` *(sementara — target min. 5 usaha)*
+- **% Responden memilih WhatsApp / mengalami kanal terpecah web→WA (Q4):** `1/1 (100%)` *(sedang membangun QR order ke WA)*
+- **% Responden pernah lupa perpanjang / kendala pascabeli (Q5):** `0/1` lupa perpanjang *(terbantu reminder)*, `1/1` kendala fleksibilitas katalog WA Bisnis
+- **% Responden bersedia mencoba WhatsApp AI BizGuide (Q6):** `1/1 (100% bersyarat — pelajari dulu kesesuaiannya)`
+- **Temuan Masalah Baru (dari W1):** Sensitivitas biaya langganan B2B (bayar Talenta Rp 6 jt/thn & POS Rp 1,349 jt/thn, menilai upgrade POS Rp 4–5 jt/thn mahal) dan kebutuhan menangkap nomor WA tamu untuk *follow-up* komplain.

@@ -4,7 +4,7 @@ tags:
   - 0xAlpha
   - progress
   - tracker
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 02 — Progress Tracker Tim `0xAlpha` (`SMH26-QLU3WG`)
@@ -43,5 +43,6 @@ updated: 2026-12-25
 ## 3. Log Harian Progress Tim
 
 - **20 Des 2026:** Audit situs live `estabiz.xlsmart.co.id`, riset merger XLSMART & ESTA Ecosystem, ekstrak dokumentasi resmi Meta Business Agent API.
-- **25 Des 2026:** Penguncian Problem Statement inti (3 akar masalah) dan konsep solusi **ESTABIZ BizPilot**; penyusunan folder `progress-tim/` dan 7 pertanyaan wawancara UMKM.
+- **25 Des 2026:** Penguncian Problem Statement inti (3 akar masalah) dan konsep solusi **BizGuide by ESTABIZ**; penyusunan folder `progress-tim/` dan 7 pertanyaan wawancara UMKM.
+- **26 Des 2026:** Finalisasi nama solusi **BizGuide by ESTABIZ** dan judul proposal resmi di [[01-Ide-Utama-dan-Problem-Statement]]; buat kerangka proposal bergaya makalah di [Google Docs Proposal](https://docs.google.com/document/d/1Isw4SSUIzXgwgBO1UrlNyh9VlpB5DPN36E6c2nuPetU/edit); input **Wawancara 1 (F&B Candikuning)** ke [[03-Panduan-dan-Log-Wawancara]], [[Rekap-Wawancara-UMKM-0xAlpha.xlsx]], dan [Google Sheets Rekap Wawancara](https://docs.google.com/spreadsheets/d/1NHK_X0qIiRwclx1TXsUKeXLoMS2SMnWxdhXVzfpMens/edit).
 - *(Tambahkan log harian setiap kali wawancara selesai atau draft bab terkumpul.)*

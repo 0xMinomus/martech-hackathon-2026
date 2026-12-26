@@ -33,7 +33,7 @@ Pada **BRAVO 500 Summit 2026** (11 Juni 2026, dihadiri 2.000+ delegasi eksekutif
 2. **`ESTA ads`:** Platform *programmatic advertising* berbasis AI & *Demand Side Platform (DSP)* untuk penargetan audiens presisi secara real-time.
 3. **`ESTA geo`:** Platform *geo-location intelligence* dari data telekomunikasi teragregasi/teranonim untuk analisis mobilitas, segmentasi berbasis lokasi, dan analisis area perdagangan.
 
-> **Koneksi Emas untuk Proposal:** Dalam Bab 6 (*Go-To-Market*), tim `0xAlpha` dapat merancang sinergi internal XLSMART: **ESTA geo** mengidentifikasi klaster wilayah UMKM padat → **ESTA ads** menayangkan kampanye *Click-to-WhatsApp* bertarget ke pemilik usaha → masuk langsung ke **ESTABIZ BizPilot (Meta Business Agent)** di WhatsApp!
+> **Koneksi Emas untuk Proposal:** Dalam Bab 6 (*Go-To-Market*), tim `0xAlpha` dapat merancang sinergi internal XLSMART: **ESTA geo** mengidentifikasi klaster wilayah UMKM padat → **ESTA ads** menayangkan kampanye *Click-to-WhatsApp* bertarget ke pemilik usaha → masuk langsung ke **BizGuide by ESTABIZ (Meta Business Agent)** di WhatsApp!
 
 ---
 

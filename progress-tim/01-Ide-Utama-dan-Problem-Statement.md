@@ -5,12 +5,20 @@ tags:
   - core-idea
   - problem-statement
 status: locked
-updated: 2026-12-25
+updated: 2026-12-26
 ---
 
 # 01 — Ide Utama & Problem Statement Resmi (`0xAlpha`)
 
 > Dokumen pengunci arah solusi tim **0xAlpha** (`SMH26-QLU3WG`) untuk Use Case **ESTABIZ by XLSMART**. Seluruh penulisan Bab 1–8 proposal wajib mengacu ke kerangka ini.
+
+---
+
+## Judul Proposal & Nama Solusi Resmi
+
+- **Nama Solusi:** **BizGuide by ESTABIZ**
+- **Judul Proposal (Cover):**
+  > **BizGuide by ESTABIZ: Konsultasi, Transaksi, dan Retensi B2B Terpadu di WhatsApp untuk UMKM Indonesia**
 
 ---
 
@@ -37,7 +45,7 @@ updated: 2026-12-25
 
 ---
 
-## 3. Konsep Solusi Utama: **ESTABIZ BizPilot** di WhatsApp
+## 3. Konsep Solusi Utama: **BizGuide by ESTABIZ** di WhatsApp
 
 ### Inti MVP (Diferensiator Utama)
 1. **Konsultan Bundling 3-Pertanyaan (Anti-Decision-Fatigue & Anti-Salah-SKU):**
